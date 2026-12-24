@@ -1,6 +1,6 @@
 print("Masukan jumlah kembalian: ")
-k = int(input())  # 576730
-u100 = (k//100000)  # 576730//100000 = 0
+k = int(input())
+u100 = (k//100000)
 s100 = (k%100000)
 
 u50 = (s100//50000)
@@ -19,9 +19,7 @@ u2 = (s5//2000)
 s2 = (s5%2000)
 
 u1 = (s2//1000)
-s1 = (s2%1000)  # s1 = 730
-
-# 576730
+s1 = (s2%1000)
 
 u0500 = (s1//500)
 s0500 = (s1%500)
@@ -54,4 +52,3 @@ print(f"Rp200     : {u0200} keping")
 print(f"Rp100     : {u0100} keping")
 print(f"Rp50      : {u0050} keping")
 print(f"Rp10      : {u0010} keping")
-# comentar lain
